@@ -14,7 +14,20 @@ It works alongside Apple's own Keyboard Brightness slider.
 
 ## Install
 
-You need a Mac with Apple silicon, a backlit keyboard, macOS 26 or later, and Apple's Command Line Tools (`xcode-select --install`). You don't need Xcode.
+You need a Mac with Apple silicon, a backlit keyboard and macOS 26 or later.
+
+1. **[Download KeyLight.zip](https://github.com/sacha9214/keylight/releases/latest/download/KeyLight.zip)** and open it to unzip it.
+2. Move **KeyLight** to your Applications folder, then open it.
+3. macOS will block it the first time, because the app isn't notarized by Apple (that takes a paid developer account). Go to **System Settings > Privacy & Security**, scroll down and click **Open Anyway**.
+4. Open Control Center, click **Edit Controls**, search for **KeyLight** and add **Keyboard Light**.
+
+If it isn't in the list, right-click the desktop, choose **Edit Widgets**, close it, and look again.
+
+To give control back to macOS, open KeyLight and choose **Automatic**.
+
+### Or build it yourself
+
+If you'd rather not run an app from a stranger, build it from the source. You only need Apple's Command Line Tools (`xcode-select --install`), not Xcode, and macOS won't block it.
 
 ```bash
 git clone https://github.com/sacha9214/keylight.git
@@ -22,12 +35,6 @@ cd keylight
 ./build.sh --install
 open ~/Applications/KeyLight.app
 ```
-
-Then open Control Center, click **Edit Controls**, search for **KeyLight** and add **Keyboard Light**.
-
-If it isn't in the list, right-click the desktop, choose **Edit Widgets**, close it, and look again.
-
-To give control back to macOS, open KeyLight and choose **Automatic**.
 
 ## Good to know
 
@@ -45,7 +52,7 @@ That last part may help you if you want to build your own Control Center button 
 
 ## Uninstall
 
-Open KeyLight and choose **Automatic**, remove the button from Control Center, then delete `~/Applications/KeyLight.app`.
+Open KeyLight and choose **Automatic**, remove the button from Control Center, then delete the app.
 
 ## License
 
